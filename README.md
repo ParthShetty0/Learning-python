@@ -24,27 +24,14 @@ Rather than splitting everything into dozens of tiny files, I have compiled my 2
 
 Here is a breakdown of the concepts covered over the 25 days:
 
-* **Days 1-5: The Fundamentals**
+* **Days 1-12: The Fundamentals**
     * Variables, Data Types, and Type Casting
     * Operators and Conditionals (`if`, `elif`, `else`)
     * Loops (`for`, `while`) and Iteration
-* **Days 6-10: Data Structures**
+* **Days 12-25: Data Structures**
     * Lists, Tuples, Sets, and Dictionaries
     * List Comprehensions
     * String Manipulation and Formatting
-* **Days 11-15: Functions & Modular Coding**
-    * Defining Functions, `*args`, and `**kwargs`
-    * Scope (Local vs. Global)
-    * Lambda Functions and Error Handling (`try`, `except`)
-* **Days 16-20: Object-Oriented Programming (OOP)**
-    * Classes and Objects
-    * Inheritance and Polymorphism
-    * Encapsulation and Abstraction
-* **Days 21-25: Practical Scripting & File Handling**
-    * Reading and Writing Files (`.txt`, `.csv`)
-    * Working with built-in modules (`os`, `sys`, `datetime`)
-    * Basic automation and network scripting concepts 
-
 ---
 
 ## ⚙️ Prerequisites
